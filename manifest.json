@@ -1,0 +1,19 @@
+{
+  "name": "Föräldrapenning-optimeraren",
+  "short_name": "FP-optimeraren",
+  "description": "Räkna ut och optimera hur ni fördelar föräldrapenningen mellan er.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f6f2",
+  "theme_color": "#2f5d50",
+  "lang": "sv",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

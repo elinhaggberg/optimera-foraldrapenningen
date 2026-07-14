@@ -1,0 +1,268 @@
+:root {
+  --bg: #f7f6f2;
+  --surface: #ffffff;
+  --text: #202524;
+  --muted: #5b6462;
+  --primary: #2f5d50;
+  --primary-contrast: #ffffff;
+  --border: #dcdcd6;
+  --warning-bg: #fdf1e0;
+  --warning-border: #e3a94c;
+  --card-disabled-bg: #efefeb;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14181a;
+    --surface: #1e2426;
+    --text: #eef1ef;
+    --muted: #a7b0ad;
+    --primary: #6fbfa4;
+    --primary-contrast: #0d1210;
+    --border: #333c3d;
+    --warning-bg: #2c2413;
+    --warning-border: #8a6423;
+    --card-disabled-bg: #23292a;
+  }
+}
+
+:root[data-theme='dark'] {
+  --bg: #14181a;
+  --surface: #1e2426;
+  --text: #eef1ef;
+  --muted: #a7b0ad;
+  --primary: #6fbfa4;
+  --primary-contrast: #0d1210;
+  --border: #333c3d;
+  --warning-bg: #2c2413;
+  --warning-border: #8a6423;
+  --card-disabled-bg: #23292a;
+}
+
+:root[data-theme='light'] {
+  --bg: #f7f6f2;
+  --surface: #ffffff;
+  --text: #202524;
+  --muted: #5b6462;
+  --primary: #2f5d50;
+  --primary-contrast: #ffffff;
+  --border: #dcdcd6;
+  --warning-bg: #fdf1e0;
+  --warning-border: #e3a94c;
+  --card-disabled-bg: #efefeb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.site-header h1 {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.site-header a {
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-decoration: underline;
+}
+
+main#app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 1.25rem;
+}
+
+.wizard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.wizard-header .step-counter {
+  margin: 0 0 0.25rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.wizard-header h2 {
+  margin: 0 0 1rem;
+}
+
+.wizard-body {
+  min-height: 8rem;
+}
+
+.field {
+  margin-bottom: 1.25rem;
+}
+
+.field label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 0.6rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.help {
+  color: var(--muted);
+  font-size: 0.88rem;
+  margin: 0.35rem 0 0;
+}
+
+.radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-bottom: 1.25rem;
+}
+
+.radio-option,
+.checkbox-option {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.radio-option label,
+.checkbox-option label {
+  font-weight: 500;
+}
+
+.wizard-nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+  gap: 0.75rem;
+}
+
+button {
+  font-size: 1rem;
+  padding: 0.65rem 1.1rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--primary-contrast);
+  border-color: var(--primary);
+  font-weight: 600;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--text);
+}
+
+.card-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  background: var(--bg);
+}
+
+.card h3 {
+  margin: 0;
+}
+
+.card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.card button {
+  margin-top: auto;
+}
+
+.card-active {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 1px var(--primary);
+}
+
+.result-panel {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.result-panel h3 {
+  margin-top: 0;
+}
+
+.result-panel .total {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.result-panel .rekommendation {
+  font-weight: 600;
+}
+
+.varning {
+  background: var(--warning-bg);
+  border: 1px solid var(--warning-border);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin-top: 0.75rem;
+  font-size: 0.92rem;
+}
+
+.site-footer {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 1rem 1.25rem 2rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.site-footer a {
+  color: inherit;
+}
