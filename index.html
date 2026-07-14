@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Föräldrapenning-optimeraren</title>
+    <meta
+      name="description"
+      content="Räkna ut och optimera hur ni fördelar föräldrapenningen — längst tid, mest pengar eller mest tid tillsammans."
+    />
+    <meta name="theme-color" content="#2f5d50" />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icons/icon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Föräldrapenning-optimeraren</h1>
+      <a href="#" id="reset-link">Börja om</a>
+    </header>
+
+    <main id="app" aria-live="polite"></main>
+
+    <footer class="site-footer">
+      <p>
+        Förenklad beräkning för planering — inte ett officiellt besked. Kontrollera alltid med
+        <a href="https://www.forsakringskassan.se" target="_blank" rel="noopener noreferrer"
+          >Försäkringskassan</a
+        >.
+      </p>
+    </footer>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
